@@ -1,0 +1,8 @@
+{
+  "org": "BambooAgents",
+  "repo": "test-my-random-vibe-project",
+  "visibility": "public",
+  "enforcement": "strong",
+  "agent": "BambooTheAgent",
+  "team": "pi-agents"
+}
